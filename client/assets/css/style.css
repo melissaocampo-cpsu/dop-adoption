@@ -1,0 +1,131 @@
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #fde2e4);
+  margin: 0;
+  padding: 0;
+}
+
+
+.container {
+  max-width: 900px;
+  margin: 60px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+
+input {
+  width: 30%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2d89ef;
+  box-shadow: 0 0 5px rgba(45,137,239,0.3);
+}
+
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #2d89ef;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 30px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #1b5fa7;
+  transform: translateY(-2px);
+}
+
+
+#list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Dog card */
+#list div {
+  background: #fafafa;
+  border-radius: 16px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#list div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+}
+
+/* Dog image */
+#list img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+/* Dog name */
+#list b {
+  display: block;
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+/* Adopt button */
+#list button {
+  width: auto;
+  padding: 8px 18px;
+  background: #28a745;
+  border-radius: 20px;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+#list button:hover {
+  background: #1e7e34;
+}
+
+/* Adopted state */
+.adopted {
+  opacity: 0.6;
+}
+
+/* Adopted badge */
+.adopted::after {
+  content: "ADOPTED";
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #dc3545;
+  color: white;
+  padding: 4px 10px;
+  font-size: 11px;
+  border-radius: 20px;
+}
